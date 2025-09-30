@@ -1,6 +1,6 @@
 # @awboost/aws-vault-credentials
 
-Load current AWS credentials from [aws-vault](https://github.com/99designs/aws-vault).
+Load current AWS credentials from [aws-vault](https://github.com/ByteNess/aws-vault).
 
 ## Usage
 
